@@ -8,8 +8,8 @@
 
 A big modification of Hungry Shapes 2 with new game features and many QOL updates to the editor.
 
-<img alt="Bild_2026_12_19_21_04_09_339" src="https://github.com/user-attachments/assets/2cff7cda-35fc-4779-8b2e-99bb221f740b" />
-<img alt="Bild_2026_12_19_21_04_11_352" src="https://github.com/user-attachments/assets/7bc379f5-200b-4e35-9e6d-9049b7043eda" />
+<img width="400" alt="Bild_2026_12_19_21_04_09_339" src="https://github.com/user-attachments/assets/2cff7cda-35fc-4779-8b2e-99bb221f740b" />
+<img width="400" alt="Bild_2026_12_19_21_04_11_352" src="https://github.com/user-attachments/assets/7bc379f5-200b-4e35-9e6d-9049b7043eda" />
 
 # New Features
 ## Purple shapes that want 3 foods
