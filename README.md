@@ -65,3 +65,6 @@ Overlay one object over another and press "Cutter" to cut a part out of another 
 
 <img width="1603" height="1203" alt="Bild_2026_12_19_21_10_31_347" src="https://github.com/user-attachments/assets/27722cd7-1f5d-48e9-8494-72ca0261a7be" />
 
+## Loading any of the 30 main levels in the editor
+
+<img width="1598" height="1201" alt="Bild_2026_12_19_21_13_43_331" src="https://github.com/user-attachments/assets/b8dc9274-3478-4d1a-bdcb-42de631f95c2" />
