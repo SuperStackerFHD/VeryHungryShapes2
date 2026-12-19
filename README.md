@@ -30,8 +30,8 @@ A big modification of Hungry Shapes 2 with new game features and many QOL update
 
 ## New backgrounds: Sunset and night time 
 
-<img width="500" alt="Bild_2026_12_19_21_11_21_979" src="https://github.com/user-attachments/assets/dcbab20b-c929-4c3f-84a9-f1b0dd996608" />
-<img width="500" alt="Bild_2026_12_19_21_11_23_929" src="https://github.com/user-attachments/assets/72868b3c-e235-4f94-939d-f92a946a3847" />
+<img width="400" alt="Bild_2026_12_19_21_11_21_979" src="https://github.com/user-attachments/assets/dcbab20b-c929-4c3f-84a9-f1b0dd996608" />
+<img width="400" alt="Bild_2026_12_19_21_11_23_929" src="https://github.com/user-attachments/assets/72868b3c-e235-4f94-939d-f92a946a3847" />
 
 ## Static circles
 
