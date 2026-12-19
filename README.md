@@ -1,5 +1,5 @@
 # Very Hungry Shapes 2
-## [Download Very Hungry Shapes 2 v1.0.0](temp)
+## [Download Very Hungry Shapes 2 v1.0.0](https://github.com/SuperStackerFHD/VeryHungryShapes2/releases/download/1.0.0/VERY_HUNGRY_SHAPES_2_V1.0.0.swf)
 [Download Flash Player 11](https://archive.org/download/flashplayer_11/flashplayer_11.exe)
 
 [Ruffle Player](https://ruffle.rs/demo/)
@@ -8,8 +8,8 @@
 
 A big modification of Hungry Shapes 2 with new game features and many QOL updates to the editor.
 
-<img width="500" alt="Bild_2026_12_19_21_04_09_339" src="https://github.com/user-attachments/assets/2cff7cda-35fc-4779-8b2e-99bb221f740b" />
-<img width="500" alt="Bild_2026_12_19_21_04_11_352" src="https://github.com/user-attachments/assets/7bc379f5-200b-4e35-9e6d-9049b7043eda" />
+<img alt="Bild_2026_12_19_21_04_09_339" src="https://github.com/user-attachments/assets/2cff7cda-35fc-4779-8b2e-99bb221f740b" />
+<img alt="Bild_2026_12_19_21_04_11_352" src="https://github.com/user-attachments/assets/7bc379f5-200b-4e35-9e6d-9049b7043eda" />
 
 # New Features
 ## Purple shapes that want 3 foods
