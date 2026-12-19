@@ -40,10 +40,10 @@ A big modification of Hungry Shapes 2 with new game features and many QOL update
 ## Object cutter
 Overlay one object over another and press "Cutter" to cut a part out of another object
 
-<img width="350" alt="Bild_2026_12_19_21_12_34_664" src="https://github.com/user-attachments/assets/0324a952-b7a0-4c37-aecb-3c7d1b62bb44" />
-<img width="350" alt="Bild_2026_12_19_21_12_37_5" src="https://github.com/user-attachments/assets/a0737c6c-c42e-4bc6-b85f-097243111e2e" />
-<img width="350" alt="Bild_2026_12_19_21_12_56_212" src="https://github.com/user-attachments/assets/25889dc6-6ed4-415e-a087-17a5855d8e45" />
-<img width="350" alt="Bild_2026_12_19_21_12_58_483" src="https://github.com/user-attachments/assets/6b7b7ca1-9889-4e4a-9f5c-62f7afc8430c" />
+<img width="400" alt="Bild_2026_12_19_21_12_34_664" src="https://github.com/user-attachments/assets/0324a952-b7a0-4c37-aecb-3c7d1b62bb44" />
+<img width="400" alt="Bild_2026_12_19_21_12_37_5" src="https://github.com/user-attachments/assets/a0737c6c-c42e-4bc6-b85f-097243111e2e" />
+<img width="400" alt="Bild_2026_12_19_21_12_56_212" src="https://github.com/user-attachments/assets/25889dc6-6ed4-415e-a087-17a5855d8e45" />
+<img width="400" alt="Bild_2026_12_19_21_12_58_483" src="https://github.com/user-attachments/assets/6b7b7ca1-9889-4e4a-9f5c-62f7afc8430c" />
 
 
 
